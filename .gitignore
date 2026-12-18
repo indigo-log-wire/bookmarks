@@ -1,0 +1,6 @@
+# bookmarks (indigo-log-wire) local ignores
+*.bak
+*.swp
+*.log
+lazy-lock.json
+.DS_Store
